@@ -8,7 +8,6 @@ I build desktop and self-hosted software, mostly in Rust.
 
 ## Other projects
 
-- **[Abyssal Arsenal](https://github.com/AbyssalOath/abyssal-arsenal)**: a self-hosted IT operations platform for managing Linux and Windows hosts.
 - **[Abyssal Thread](https://github.com/AbyssalOath/abyssal-thread)**: a pattern design studio for crochet and other crafts, built to make custom patterns easier for my wife.
 - **[Abyssal Scoring](https://github.com/AbyssalOath/abyssal-scoring)**: a local-first, cross-platform scoreboard app.
 - **[Abyssal Abacus](https://github.com/AbyssalOath/abyssal-abacus)**: a calculator written in Rust.
